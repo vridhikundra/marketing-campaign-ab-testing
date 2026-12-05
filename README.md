@@ -65,7 +65,7 @@ Seaborn, SciPy, Statsmodels and SQLite.
 
 ## Conversion Rate Visualization
 
-![Conversion Rates](figures/conversion_confidence_intervals.png)
+![Conversion Rates](conversion_confidence_intervals.png)
 
 Error bars represent 95% Wilson confidence intervals.
 
