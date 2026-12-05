@@ -1,0 +1,22 @@
+Metric,Value
+Total Customers,8000.0
+Control Customers,4043.0
+Treatment Customers,3957.0
+Required Sample Per Group,3205.0
+Planned Power (%),87.89986328938608
+Control Conversion Rate (%),7.840712342320059
+Treatment Conversion Rate (%),9.906494819307555
+SRM Chi-square Statistic,0.9245
+SRM P-value,0.33629618667661376
+Z-statistic,3.2504823470523916
+Z-test P-value,0.0011520942076025825
+Chi-square Statistic,10.56563548849924
+Chi-square P-value,0.0011520942076025764
+Absolute Uplift (pp),2.065782476987496
+Relative Uplift (%),26.34687241154715
+Relative Risk,1.2634687241154714
+Cohen's h,0.07276304213267049
+Absolute Uplift CI Lower (pp),0.8201075050502875
+Absolute Uplift CI Upper (pp),3.3163070981800455
+Relative Uplift CI Lower (%),9.685901830159938
+Relative Uplift CI Upper (%),45.53859613515377
